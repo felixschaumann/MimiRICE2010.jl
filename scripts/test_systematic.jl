@@ -30,7 +30,7 @@ n_opt_periods = 30
 
 # Output directories
 results_dir = joinpath(@__DIR__, "../results/convergence_test")
-obsidian_dir = "/Users/fsch/Documents/Obsidian_Vault/PhD/Inefficient mitigation/Figures"
+obsidian_dir = "/Users/fsch/Research/Notes/Projects/Adaptation Mitigation/Figures"
 mkpath(results_dir)
 
 # Get backstop prices
